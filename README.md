@@ -1,1 +1,1 @@
-Sigma Isles — сайт сервера Minecraft. IP: sigmaisles.sigma.band
+Sigma Isles — сайт сервера Minecraft. IP: sigmaisles.club
